@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Volintika's Website</title>
+    <meta charset="utf-8">
+    <style>
+        body {
+            background-color: #f0f5ff;
+            font-family: Arial, sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #c8d8f8;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px solid #5b8dee;
+        }
+
+        header h1 { color: #1a4a8a; margin: 0; }
+        header p  { color: #1a3060; margin: 6px 0 0; font-style: italic; }
+
+        nav {
+            background-color: #7ab0f5;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover { text-decoration: underline; }
+
+        .content {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 16px 40px;
+        }
+
+        h2 {
+            color: #1a4a8a;
+            border-bottom: 2px solid #c8d8f8;
+            padding-bottom: 4px;
+        }
+
+        section {
+            background-color: #fff;
+            border: 1px solid #7ab0f5;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Table */
+        table, th, td {
+            border: 1px solid #7ab0f5;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #c8d8f8;
+            color: #1a4a8a;
+            padding: 8px 14px;
+            text-align: left;
+        }
+
+        td { padding: 8px 14px; }
+
+        tr:nth-child(even) td { background-color: #eef4ff; }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 9px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 0.95em;
+            cursor: pointer;
+            text-decoration: none;
+            margin: 5px 4px;
+            font-weight: bold;
+        }
+
+        .btn-pink    { background-color: #5b8dee; color: #fff; }
+        .btn-outline { background-color: #fff; color: #1a4a8a; border: 2px solid #5b8dee; }
+        .btn-dark    { background-color: #1a4a8a; color: #fff; }
+        .btn-light   { background-color: #c8d8f8; color: #1a4a8a; }
+        .btn-pill    { background-color: #7ab0f5; color: #fff; border-radius: 20px; }
+        .btn-shadow  { background-color: #fff; color: #1a4a8a; border: 2px solid #5b8dee;
+                       box-shadow: 3px 3px 0 #5b8dee; }
+
+        .btn:hover { opacity: 0.85; }
+
+        /* Links list */
+        ul.link-list { list-style: none; padding: 0; }
+        ul.link-list li { padding: 6px 0; border-bottom: 1px dashed #7ab0f5; }
+        ul.link-list a { color: #1a4a8a; text-decoration: none; }
+        ul.link-list a:hover { text-decoration: underline; }
+
+        /* Gallery */
+        .gallery img {
+            border: 2px solid #7ab0f5;
+            border-radius: 6px;
+            margin: 5px;
+        }
+
+        footer {
+            background-color: #c8d8f8;
+            text-align: center;
+            padding: 16px;
+            border-top: 3px solid #5b8dee;
+            color: #1a3060;
+            font-size: 0.9em;
+        }
+
+        footer a { color: #1a4a8a; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        .back-to-top {
+            display: inline-block;
+            background-color: #1a4a8a;
+            color: #fff;
+            padding: 7px 18px;
+            border-radius: 15px;
+            text-decoration: none;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <!-- ① Marquee -->
+    <marquee bgcolor="#c8d8f8" scrollamount="5" direction="left">
+        &nbsp;&nbsp; Welcome to Volintika's Website! &nbsp;✦&nbsp;
+        Novels · Travel · Mountaineering · Gaming &nbsp;✦&nbsp;
+        3rd Year · International Service Management · TCU
+    </marquee>
+
+    <header>
+        <h1>Volintika Inti Aura</h1>
+        <p>"It's not about how long we live, but how meaningful our lives are."</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="contact.html">Contact</a>
+        <a href="#media">Media</a>
+        <a href="#schedule">Schedule</a>
+        <a href="https://www.google.com/" target="_blank">Google</a>
+    </nav>
+
+    <div class="content">
+
+        <!-- ── About Me ── -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <!-- ③ Profile photo — save your photo as images/photo.jpg -->
+            <img src="images/photo.jpg" alt="Volintika Inti Aura"
+                 width="140" height="170"
+                 style="float:right; border-radius:8px; border:3px solid #5b8dee; margin:0 0 10px 16px;"
+                 onerror="this.style.display='none'">
+
+            <!-- ② Table -->
+            <table>
+                <tr><th>Name</th>       <td>Volintika Inti Aura</td></tr>
+                <tr><th>Department</th> <td>International Service Management</td></tr>
+                <tr><th>Year</th>       <td>3rd Year</td></tr>
+                <tr><th>Motto</th>      <td><q>It's not about how long we live, but how meaningful our lives are.</q></td></tr>
+                <tr><th>Email</th>      <td><a href="mailto:112211112@gms.tcu.edu.tw">112211112@gms.tcu.edu.tw</a></td></tr>
+                <tr><th>Address</th>    <td>Jieren St. 67, Hualien, Taiwan</td></tr>
+            </table>
+
+            <br>
+            <p>
+                Hi! I'm <b>Volintika</b>, a 3rd-year student at
+                <abbr title="Tzu Chi University">TCU</abbr>.
+                I love reading novels, traveling, mountaineering, and playing games.
+                This website was made for my Web Design class.
+            </p>
+        </section>
+
+        <!-- ③ Image Gallery -->
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="images/img1.jpg" alt="Photo 1" width="180" height="130" onerror="this.style.display='none'">
+                <img src="images/img2.jpg" alt="Photo 2" width="180" height="130" onerror="this.style.display='none'">
+                <img src="images/img3.jpg" alt="Photo 3" width="180" height="130" onerror="this.style.display='none'">
+            </div>
+            <p style="color:#999; font-size:0.82em; margin-top:6px;">
+                Put your images in the <code>images/</code> folder named img1.jpg, img2.jpg, img3.jpg.
+            </p>
+        </section>
+
+        <!-- ④⑤⑧ Media -->
+        <section id="media">
+            <h2>Media</h2>
+
+            <h3 style="color:#5b8dee;">Audio</h3>
+            <audio controls>
+                <source src="audio/sample.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p style="color:#999; font-size:0.82em;">Place your MP3 at <code>audio/sample.mp3</code></p>
+
+            <br>
+
+            <h3 style="color:#5b8dee;">YouTube Video</h3>
+            <iframe width="500" height="280"
+                src="https://www.youtube.com/embed/OIh98DfQU9k"
+                title="YouTube Video"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                style="border:2px solid #7ab0f5; border-radius:6px; margin-top:6px;">
+            </iframe>
+
+            <br><br>
+
+            <h3 style="color:#5b8dee;">Local Video</h3>
+            <video controls width="380" style="border:2px solid #7ab0f5; border-radius:6px;">
+                <source src="audio/sample.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+            <p style="color:#999; font-size:0.82em;">Place your MP4 at <code>audio/sample.mp4</code></p>
+        </section>
+
+        <!-- ② Schedule Table -->
+        <section id="schedule">
+            <h2>Weekly Schedule</h2>
+            <table style="width:100%;">
+                <caption style="color:#1a4a8a; font-style:italic; margin-bottom:6px;">
+                    Volintika's Class Schedule — Year 3
+                </caption>
+                <tr>
+                    <th>Time</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                </tr>
+                <tr>
+                    <td>09:10–12:10</td>
+                    <td>Self Media Operation Management</td>
+                    <td style="text-align:center;">—</td>
+                    <td>Chain Business Practices</td>
+                </tr>
+                <tr>
+                    <td>10:20–12:10</td>
+                    <td style="text-align:center;">—</td>
+                    <td>Aerobic Dance</td>
+                    <td style="text-align:center;">—</td>
+                </tr>
+                <tr>
+                    <td>13:30–15:20</td>
+                    <td>TOEIC Speaking and Writing</td>
+                    <td style="text-align:center;">—</td>
+                    <td style="text-align:center;">—</td>
+                </tr>
+                <tr>
+                    <td>15:40–17:30</td>
+                    <td>Web Visual Programming Design</td>
+                    <td>AI Principles and Ethics</td>
+                    <td style="text-align:center;">—</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- ⑦ Links -->
+        <section id="links">
+            <h2>Links</h2>
+            <ul class="link-list">
+                <li><a href="hobbies.html">My Hobbies Page</a> — internal page</li>
+                <li><a href="contact.html">Contact Me</a> — internal page</li>
+                <li><a href="https://www.youtube.com/" target="_blank">YouTube</a> — opens in new tab</li>
+                <li><a href="https://www.google.com/" target="_blank">Google</a> — opens in new tab</li>
+                <li><a href="mailto:112211112@gms.tcu.edu.tw">Email Me</a></li>
+            </ul>
+            <br>
+            <!-- Image as a link -->
+            <a href="https://www.netflix.com/title/80232398" target="_blank">
+                <img src="images/img1.jpg" alt="Bridgerton link"
+                     width="120" height="80"
+                     style="border:2px solid #5b8dee; border-radius:6px;"
+                     onerror="this.style.display='none'">
+            </a>
+            <p style="color:#999; font-size:0.82em; margin-top:4px;">↑ Image used as a hyperlink</p>
+        </section>
+
+        <!-- ⑩ CSS Buttons -->
+        <section id="buttons">
+            <h2>CSS Button Design</h2>
+            <a href="index.html"   class="btn btn-pink">Pink</a>
+            <a href="hobbies.html" class="btn btn-outline">Outline</a>
+            <a href="contact.html" class="btn btn-dark">Dark Pink</a>
+            <button class="btn btn-light">Light</button>
+            <button class="btn btn-pill">Pill</button>
+            <button class="btn btn-shadow">Shadow</button>
+        </section>
+
+        <!-- ⑨ Visual Effects -->
+        <section id="visual">
+            <h2>Visual Effects</h2>
+
+            <marquee direction="left" scrollamount="6"
+                     bgcolor="#c8d8f8" style="padding:6px; border-radius:5px; margin-bottom:8px;">
+                ✦ scrolling left — visual effect ✦
+            </marquee>
+
+            <marquee direction="right" scrollamount="4" behavior="alternate"
+                     bgcolor="#7ab0f5" style="color:#fff; padding:6px; border-radius:5px; margin-bottom:10px;">
+                ↔ bounce (alternate behavior) ↔
+            </marquee>
+
+            <p>
+                <b>Bold</b> &nbsp;|&nbsp;
+                <i>Italic</i> &nbsp;|&nbsp;
+                <mark>Highlighted</mark> &nbsp;|&nbsp;
+                <del>Deleted</del> &nbsp;|&nbsp;
+                <ins>Inserted</ins> &nbsp;|&nbsp;
+                <small>Small</small> &nbsp;|&nbsp;
+                H<sub>2</sub>O &nbsp;|&nbsp;
+                x<sup>2</sup>
+            </p>
+            <br>
+            <p style="border:2px solid #5b8dee; padding:8px; border-radius:5px; text-align:center;">Solid border</p>
+            <p style="border:2px dashed #5b8dee; padding:8px; border-radius:5px; text-align:center; margin-top:6px;">Dashed border</p>
+            <p style="border:2px dotted #5b8dee; padding:8px; border-radius:5px; text-align:center; margin-top:6px;">Dotted border</p>
+            <p style="border:3px double #1a4a8a; padding:8px; border-radius:5px; text-align:center; margin-top:6px;">Double border</p>
+
+            <br>
+            <blockquote style="border-left:4px solid #5b8dee; padding:10px 16px;
+                               background:#eef4ff; border-radius:0 6px 6px 0; font-style:italic;">
+                <q style="color:#1a4a8a;">
+                    The pen is mightier than the sword, but a good novel is mightiest of all.
+                </q>
+            </blockquote>
+        </section>
+
+    </div><!-- end .content -->
+
+    <footer>
+        <a class="back-to-top" href="#top">↑ Back to Top</a>
+        <p>
+            <a href="index.html">Home</a> &nbsp;|&nbsp;
+            <a href="hobbies.html">Hobbies</a> &nbsp;|&nbsp;
+            <a href="contact.html">Contact</a>
+        </p>
+        <p style="margin-top:6px;">&copy; 2026 Volintika Inti Aura</p>
+    </footer>
+
+</body>
+</html>
